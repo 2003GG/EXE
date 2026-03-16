@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>TicketMatch</h1>
+        <nav>
+            <ul>
+                <li>
+                    Accueil
+                </li>
+                <li>
+                    Matchs
+                </li>
+                <li>
+                    Mes Réservations
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="Prochain_match">
+            <h2>Manchester City VS Barcelona</h2>
+            <h2> l'heure du match : 12:00</h2>
+            <h2>stade : camp now</h2>
+            <h1>À propos du club : <p>the champions league semi final of the great version </p>
+            </h1>
+                <form action="">
+                    <label for="name">name :
+                    <input type="text" id="name">
+                    </label>
+                    <label for="email">Email :
+                    <input type="email" id="email">
+                    </label>
+                    <label for="telephone">
+                        <input type="text", id="telephone">
+                    </label>
+                    <label for="match">Match :
+                    <select id="match">
+                        <option value="fc-koorawave-vs-raja-club">FC KOORAWAVE vs Raja Club — 15/03/2025</option>
+                        <option value="fc-koorawave-vs-wydad-ac">FC KOORAWAVE vs Wydad AC — 22/03/2025</option>
+                        <option value="fc-koorawave-vs-as-far">FC KOORAWAVE vs AS FAR — 05/04/2025</option>
+                    </select>
+                    </label>
+                    <label for="categorie">Catégorie de place :
+                    <input type="radio" name="categorie" value="tribune"> Tribune
+                    <input type="radio" name="categorie" value="virage"> Virage
+                    <input type="radio" name="categorie" value="pelouse"> Pelouse
+                    </label>
+                    <label for="nombre">Nombre de tickets :
+                    <input type="number" id="nombre" min="1" max="10">  
+                    </label>
+                    <label for="commentaire">Commentaire :
+                    <textarea id="commentaire"></textarea>
+                    </label>
+                    <label for="conditions">
+                    <input type="checkbox" id="conditions"> J'accepte les conditions générales  
+                    <button type="submit">Réserver mon ticket</button>
+                </form>
+
+
+        </section>
+    </main>
+ 
+                <footer>
+                © 2025 FC KOORAWAVE — Tous droits réservés 
+            </footer>
+</body>
+</html>

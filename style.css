@@ -1,0 +1,21 @@
+body {
+    font-family: sans-serif;
+    background-color: #f5f5f5;
+}
+
+header{
+    background-color: #27AE60;
+    color:white;
+    padding: 20px;
+    flex: auto;
+}
+nav{
+    color: white;
+}
+nav.hover{
+    color: silver;
+}
+.Prochain_match{
+    border-radius: 20%;
+ border-left: 4px red;
+}
